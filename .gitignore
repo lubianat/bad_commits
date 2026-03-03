@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+
+_badscan/
+bad_commits_*.json
+bad_commits_*.html
